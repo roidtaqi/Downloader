@@ -1,0 +1,7 @@
+*.mp4
+*.mkv
+*.srt
+LINK.FILM_*
+.env
+venv/
+__pycache__/
